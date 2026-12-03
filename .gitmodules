@@ -1,0 +1,16 @@
+[submodule "zlib"]
+	path = zlib
+	url = ../zlib
+	branch = main
+[submodule "stb"]
+	path = stb
+	url = ../stb
+	branch = main
+[submodule "unac"]
+	path = unac
+	url = ../unac
+	branch = main
+[submodule "sqlite"]
+	path = sqlite
+	url = ../sqlite
+	branch = main
